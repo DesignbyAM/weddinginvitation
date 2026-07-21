@@ -1,0 +1,237 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+    background:#000;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   HERO
+========================= */
+
+#hero{
+    position:relative;
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+#cover{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+    background:#000;
+    z-index:1;
+}
+
+/* =========================
+   ENVELOPE
+========================= */
+
+#envelope{
+    position:absolute;
+    left:50%;
+    top:55%;
+    width:520px;
+    transform:translate(-50%,-50%);
+    cursor:pointer;
+    z-index:50;
+    transition:all .8s ease;
+}
+
+/* =========================
+   BODY
+========================= */
+
+#body{
+    display:block;
+    width:100%;
+}
+
+/* =========================
+   FLAP
+========================= */
+
+#flap{
+    position:absolute;
+    top:-45px;
+    left:-17px;
+    width:103%;
+    transform-origin:top center;
+    transition:transform 1s ease;
+    z-index:100;
+}
+
+/* =========================
+   INVITATION
+========================= */
+
+#invitationSection{
+    width:100%;
+}
+
+#invitation{
+    width:100%;
+    display:block;
+}
+
+/* =========================
+   TAP TO OPEN
+========================= */
+
+#tapText{
+    position:absolute;
+    left:50%;
+    top:75%;
+    transform:translateX(-50%);
+    color:#fff;
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:1px;
+    text-shadow:0 2px 8px rgba(0,0,0,.5);
+    z-index:100;
+    animation:float 2s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateX(-50%) translateY(0);
+    }
+    50%{
+        transform:translateX(-50%) translateY(-8px);
+    }
+    100%{
+        transform:translateX(-50%) translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    #envelope{
+        width:80vw;
+    }
+
+    #tapText{
+        font-size:18px;
+        top:30%;
+    }
+
+}
+#invitationSection{
+    position:relative;
+    width:100%;
+}
+
+#countdown{
+    position:absolute;
+
+    top:43.5%;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+    gap:12px;
+
+    color:#5b4636;
+    text-align:center;
+
+    z-index:999;
+}
+
+#countdown span{
+    display:block;
+    font-size:60px;
+    font-weight:bold;
+}
+
+#countdown small{
+    font-size:11px;
+}
+#locationBtn{
+    position:absolute;
+
+    top:92%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    background:#ffffff;
+    color:#6d5745;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-size:18px;
+    font-weight:bold;
+
+    z-index:9999;
+}
+#mapButton{
+
+    position:absolute;
+
+    bottom:5%;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:260px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    z-index:999;
+}
+#mapButton{
+
+    position:absolute;
+
+    top:92%;      /* عدليها إذا احتجتي */
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:230px;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+    transition:.3s;
+}
+
+#mapButton:hover{
+
+    transform:translate(-50%,-50%) scale(1.03);
+
+}
